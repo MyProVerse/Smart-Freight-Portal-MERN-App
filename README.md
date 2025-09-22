@@ -1,11 +1,10 @@
-<<<<<<< HEAD
-# Smart-freight-portal
+# Smart Freight Portal
+
 Smart Freight Portal is a full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
-=======
-Smart Freight Portal
+
+## Repository Description
+
 The Smart Freight Portal is a full-stack web-based logistics platform designed to optimize freight management using AI-driven tools. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js), it addresses inefficiencies in the logistics industry such as underutilized truck capacity, manual processes, and delayed deliveries.
-Repository Description
-Smart Freight Portal is a full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
 Features
 
 Real-time Shipment Tracking: Provides live updates on shipment locations and statuses using Socket.IO.
@@ -70,8 +69,8 @@ API keys for Google Maps, JazzCash, Twilio, Cloudinary, and SMTP (e.g., Gmail)
 Steps
 
 Clone the Repository
-git clone https://github.com/MyProVerse/smart-freight-portal.git
-cd smart-freight-portal
+git clone https://github.com/MyProVerse/Smart-Freight-Portal-MERN-App.git
+cd Smart-Freight-Portal-MERN-App
 
 
 Set Up Environment Variables
@@ -194,4 +193,4 @@ LinkedIn: Ali Zaman - Full Stack Developer
 Check out my GitHub profile for more details!
 License
 This project is licensed under the MIT License - see the LICENSE file for details.
->>>>>>> a5940d5 (Initial commit: Add client and server folders with README)
+
