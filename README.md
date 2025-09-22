@@ -1,192 +1,265 @@
-Smart Freight Portal
-The Smart Freight Portal is a full-stack web-based logistics platform designed to optimize freight management using AI-driven tools. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js), it addresses inefficiencies in the logistics industry such as underutilized truck capacity, manual processes, and delayed deliveries.
-Repository Description
-Smart Freight Portal is a full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
-Features
+# Smart Freight Portal
 
-Real-time Shipment Tracking: Provides live updates on shipment locations and statuses using Socket.IO.
-Automated Documentation: Generates invoices, manifests, and compliance documents automatically with PDFkit.
-Dynamic Pricing: Calculates pricing based on weight, distance, and market demand using custom algorithms.
-Route Optimization: Integrates Google Maps API for efficient route planning.
-Load Management: Maximizes truck capacity and reduces empty miles with AI-driven optimization.
-Seamless Communication: Facilitates real-time messaging between stakeholders via Socket.IO.
-Secure Payment Processing: Supports JazzCash integration for secure transactions.
-Predictive Analytics: Offers insights for decision-making using historical data.
+A full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
 
-Project Structure
-The repository is organized into two main subdirectories:
+## 📋 Table of Contents
 
-client: Frontend built with React.js and React-Bootstrap, responsible for the user interface and client-side logic.
-server: Backend built with Node.js and Express.js, handling API endpoints, business logic, and database interactions.
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+- [Usage](#usage)
+- [API Documentation](#api-documentation)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
 
-Both directories have their own .env files (gitignored) and package.json files for dependencies.
-Tech Stack
-Frontend
+## 🚀 Overview
 
-React.js: For building a responsive and dynamic user interface.
-React-Bootstrap: For styling with pre-built Bootstrap components.
-Framer Motion: For smooth animations and transitions.
-Socket.IO-Client: For real-time communication with the backend.
-React Router: For client-side routing.
-Axios: For making HTTP requests to the backend.
+The Smart Freight Portal is a comprehensive web-based logistics platform that addresses inefficiencies in the freight industry such as underutilized truck capacity, manual processes, and delayed deliveries. Built with modern technologies, it provides real-time tracking, automated documentation, and intelligent route optimization.
 
-Backend
+## ✨ Features
 
-Node.js: Runtime environment for the server.
-Express.js: Web framework for building RESTful APIs.
-MongoDB: NoSQL database for scalable data storage.
-Mongoose: ODM for MongoDB to manage schemas and queries.
-Socket.IO: For real-time bidirectional communication.
-JWT & bcrypt: For authentication and password hashing.
-Nodemailer: For email notifications.
-Cloudinary: For image and file uploads.
+- **🔄 Real-time Shipment Tracking**: Live updates on shipment locations and statuses using Socket.IO
+- **📄 Automated Documentation**: Auto-generates invoices, manifests, and compliance documents with PDFkit
+- **💰 Dynamic Pricing**: Calculates pricing based on weight, distance, and market demand
+- **🗺️ Route Optimization**: Integrates Google Maps API for efficient route planning
+- **📦 Load Management**: Maximizes truck capacity and reduces empty miles with AI-driven optimization
+- **💬 Seamless Communication**: Real-time messaging between stakeholders via Socket.IO
+- **🔒 Secure Payment Processing**: JazzCash integration for secure transactions
+- **📊 Predictive Analytics**: Data-driven insights for decision-making
+- **👥 Role-based Access**: Separate dashboards for shippers, carriers, drivers, and admins
 
-External APIs
+## 🛠️ Tech Stack
 
-Google Maps API: For route optimization and tracking.
-OpenWeatherMap API: For weather data integration (optional).
-JazzCash API: For payment processing.
-Twilio: For SMS notifications.
+### Frontend
+- **React.js** - Dynamic user interface
+- **React-Bootstrap** - UI components and styling
+- **Framer Motion** - Smooth animations and transitions
+- **Socket.IO-Client** - Real-time communication
+- **React Router** - Client-side routing
+- **Axios** - HTTP requests
+- **Recharts** - Data visualization
+- **React Hook Form** - Form handling
 
-Dependencies
-Refer to client/package.json and server/package.json for a complete list of dependencies. Key ones include:
+### Backend
+- **Node.js** - Runtime environment
+- **Express.js** - Web framework for RESTful APIs
+- **MongoDB** - NoSQL database
+- **Mongoose** - MongoDB ODM
+- **Socket.IO** - Real-time bidirectional communication
+- **JWT & bcrypt** - Authentication and password hashing
+- **Nodemailer** - Email notifications
+- **Cloudinary** - Image and file uploads
+- **Winston** - Logging
 
-Client: react, react-dom, axios, socket.io-client, framer-motion, react-bootstrap, bootstrap.
-Server: express, mongoose, socket.io, jsonwebtoken, bcrypt, nodemailer.
+### External APIs
+- **Google Maps API** - Route optimization and tracking
+- **JazzCash API** - Payment processing
+- **Twilio** - SMS notifications
 
-Installation and Setup
-To run the Smart Freight Portal locally, follow these steps:
-Prerequisites
+## 📁 Project Structure
 
-Node.js: v16+ (includes npm)
-MongoDB: Local instance or MongoDB Atlas
-Git: For cloning the repository
-API keys for Google Maps, JazzCash, Twilio, Cloudinary, and SMTP (e.g., Gmail)
+```
+Smart-Freight-Portal/
+├── client/                 # Frontend React application
+│   ├── public/            # Static assets
+│   ├── src/
+│   │   ├── components/    # Reusable components
+│   │   ├── contexts/      # React contexts
+│   │   ├── pages/         # Page components
+│   │   └── services/      # API services
+│   └── package.json
+├── server/                # Backend Node.js application
+│   ├── config/           # Configuration files
+│   ├── controllers/      # Route controllers
+│   ├── middleware/       # Custom middleware
+│   ├── models/          # Database models
+│   ├── routes/          # API routes
+│   ├── services/        # Business logic services
+│   ├── utils/           # Utility functions
+│   └── package.json
+├── .gitignore
+├── LICENSE
+└── README.md
+```
 
-Steps
+## 🚀 Installation
 
-Clone the Repository
-git clone https://github.com/MyProVerse/smart-freight-portal.git
-cd smart-freight-portal
+### Prerequisites
 
+- **Node.js** v16+ (includes npm)
+- **MongoDB** (Local instance or MongoDB Atlas)
+- **Git** for cloning the repository
+- API keys for Google Maps, JazzCash, Twilio, Cloudinary, and SMTP
 
-Set Up Environment Variables
+### Setup Steps
 
-Server: Create a .env file in the server directory with the following placeholders:
-MONGO_URI=<your_mongo_uri>
-ACCESS_TOKEN_SECRET=<your_jwt_secret>
-ACCESS_TOKEN_EXPIRY=1d
-RESET_TOKEN_SECRET=<your_reset_token_secret>
-RESET_TOKEN_EXPIRY=10m
-CLOUDINARY_CLOUD_NAME=<your_cloudinary_name>
-CLOUDINARY_API_SECRET=<your_cloudinary_api_secret>
-CLOUDINARY_API_KEY=<your_cloudinary_api_key>
-PORT=8000
-NODE_ENV=development
-FRONTEND_URL=http://localhost:3000
-GOOGLE_MAPS_API_KEY=<your_google_maps_api_key>
-JAZZCASH_API_KEY=<your_jazzcash_api_key>
-JAZZCASH_SECRET=<your_jazzcash_secret>
-TWILIO_PHONE=<your_twilio_phone>
-TWILIO_SID=<your_twilio_sid>
-TWILIO_AUTH_TOKEN=<your_twilio_auth_token>
-BASE_RATE_PKR=500
-WEIGHT_RATE_PKR=50
-DISTANCE_RATE_PKR=10
-VOLUME_RATE_PKR=100
-FUEL_PRICE_PKR=300
-SMTP_HOST=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USER=<your_smtp_user>
-SMTP_PASS=<your_smtp_password>
-EMAIL_FROM=<your_email>
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/MyProVerse/Smart-Freight-Portal-MERN-App.git
+   cd Smart-Freight-Portal-MERN-App
+   ```
 
+2. **Environment Variables**
 
-Replace placeholders (e.g., <your_mongo_uri>) with your actual credentials.
-Variables like BASE_RATE_PKR configure dynamic pricing.
+   **Server (.env in server directory):**
+   ```env
+   # Database
+   MONGO_URI=<your_mongo_uri>
+   
+   # JWT Configuration
+   ACCESS_TOKEN_SECRET=<your_jwt_secret>
+   ACCESS_TOKEN_EXPIRY=1d
+   RESET_TOKEN_SECRET=<your_reset_token_secret>
+   RESET_TOKEN_EXPIRY=10m
+   
+   # Cloudinary
+   CLOUDINARY_CLOUD_NAME=<your_cloudinary_name>
+   CLOUDINARY_API_SECRET=<your_cloudinary_api_secret>
+   CLOUDINARY_API_KEY=<your_cloudinary_api_key>
+   
+   # Server Configuration
+   PORT=8000
+   NODE_ENV=development
+   FRONTEND_URL=http://localhost:3000
+   
+   # External APIs
+   GOOGLE_MAPS_API_KEY=<your_google_maps_api_key>
+   JAZZCASH_API_KEY=<your_jazzcash_api_key>
+   JAZZCASH_SECRET=<your_jazzcash_secret>
+   TWILIO_PHONE=<your_twilio_phone>
+   TWILIO_SID=<your_twilio_sid>
+   TWILIO_AUTH_TOKEN=<your_twilio_auth_token>
+   
+   # Pricing Configuration
+   BASE_RATE_PKR=500
+   WEIGHT_RATE_PKR=50
+   DISTANCE_RATE_PKR=10
+   VOLUME_RATE_PKR=100
+   FUEL_PRICE_PKR=300
+   
+   # Email Configuration
+   SMTP_HOST=smtp.gmail.com
+   SMTP_PORT=587
+   SMTP_USER=<your_smtp_user>
+   SMTP_PASS=<your_smtp_password>
+   EMAIL_FROM=<your_email>
+   ```
 
+   **Client (.env in client directory):**
+   ```env
+   VITE_GOOGLE_MAPS_API_KEY=<your_google_maps_api_key>
+   VITE_BACKEND_URL=http://localhost:8000
+   ```
 
-Client: Create a .env file in the client directory with:
-VITE_GOOGLE_MAPS_API_KEY=<your_google_maps_api_key>
-VITE_BACKEND_URL=http://localhost:8000
+3. **Install Dependencies**
 
+   **Backend:**
+   ```bash
+   cd server
+   npm install
+   ```
 
-Ensure VITE_BACKEND_URL matches the server's PORT.
+   **Frontend:**
+   ```bash
+   cd ../client
+   npm install
+   ```
 
+4. **Run the Application**
 
+   **Start Backend (Terminal 1):**
+   ```bash
+   cd server
+   npm run dev
+   ```
 
+   **Start Frontend (Terminal 2):**
+   ```bash
+   cd client
+   npm run dev
+   ```
 
-Install Dependencies
+5. **Access the Application**
+   - Open your browser at `http://localhost:3000`
+   - Register or log in to explore the platform
 
-For the server:
-cd server
-npm install
+## 📖 Usage
 
+### User Roles
+- **Shippers**: Create and manage shipment orders
+- **Carriers**: Accept and manage transportation requests
+- **Drivers**: Track routes and update delivery status
+- **Admins**: Oversee platform operations and analytics
 
-For the client:
-cd ../client
-npm install
+### Key Workflows
+1. **Order Creation**: Shippers create shipment requests with pickup/delivery details
+2. **Carrier Matching**: System matches orders with available carriers
+3. **Real-time Tracking**: Live location updates throughout the journey
+4. **Payment Processing**: Automated invoicing and secure payments
+5. **Analytics Dashboard**: Performance metrics and insights
 
+## 📚 API Documentation
 
+### Authentication Endpoints
+- `POST /api/auth/register` - User registration
+- `POST /api/auth/login` - User login
+- `POST /api/auth/logout` - User logout
+- `POST /api/auth/forgot-password` - Password reset request
 
+### Order Management
+- `GET /api/orders` - Get all orders
+- `POST /api/orders` - Create new order
+- `PUT /api/orders/:id` - Update order
+- `DELETE /api/orders/:id` - Delete order
 
-Run the Application
+### Real-time Features
+- Socket.IO events for live tracking
+- Real-time notifications
+- Live chat between stakeholders
 
-Start the server:
-cd server
-npm run dev
+## 🤝 Contributing
 
+We welcome contributions! Please follow these steps:
 
-Uses nodemon for auto-reloading during development.
+1. **Fork the repository**
+2. **Create a feature branch**
+   ```bash
+   git checkout -b feature/YourFeature
+   ```
+3. **Commit your changes**
+   ```bash
+   git commit -m "Add YourFeature"
+   ```
+4. **Push to your branch**
+   ```bash
+   git push origin feature/YourFeature
+   ```
+5. **Open a Pull Request**
 
+### Development Guidelines
+- Follow existing code style and conventions
+- Write meaningful commit messages
+- Include tests for new features
+- Update documentation as needed
 
-Start the client (in a separate terminal):
-cd client
-npm run dev
+## 📄 License
 
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-Opens at http://localhost:3000 by default (Vite server).
+## 📞 Contact
 
+**Developer**: Ali Zaman (@MyProVerse)
+- **Email**: alizaman6780@gmail.com
+- **LinkedIn**: [Ali Zaman - Full Stack Developer](https://linkedin.com/in/ali-zaman-dev)
+- **GitHub**: [@MyProVerse](https://github.com/MyProVerse)
 
+---
 
+⭐ **Star this repository if you find it helpful!**
 
-Access the Application
+🐛 **Found a bug?** [Open an issue](https://github.com/MyProVerse/Smart-Freight-Portal-MERN-App/issues)
 
-Open your browser at http://localhost:3000.
-Register or log in to explore the dashboard and features.
-
-
-
-Usage
-
-Login/Register: Access the platform via the login or registration page.
-Dashboard: Role-based dashboards for shippers, carriers, drivers, and admins.
-Shipment Management: Create, track, and manage shipments with real-time updates.
-Communication: Use the messaging system for stakeholder coordination.
-
-Contributing
-Contributions are welcome! To contribute:
-
-Fork the repository.
-Create a feature branch:git checkout -b feature/YourFeature
-
-
-Commit your changes:git commit -m "Add YourFeature"
-
-
-Push to your branch:git push origin feature/YourFeature
-
-
-Open a pull request on GitHub.
-
-Please ensure your code follows the project's style guide and includes relevant tests.
-Contact
-For inquiries or support, reach out to the project lead:
-
-Developer: Ali Zaman (@MyProVerse)
-Email: alizaman6780@gmail.com
-LinkedIn: Ali Zaman - Full Stack Developer
-
-Check out my GitHub profile for more details!
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
+💡 **Have a feature request?** [Start a discussion](https://github.com/MyProVerse/Smart-Freight-Portal-MERN-App/discussions)
