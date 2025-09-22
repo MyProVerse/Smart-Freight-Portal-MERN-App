@@ -1,7 +1,17 @@
+<<<<<<< HEAD
 Smart Freight Portal
 The Smart Freight Portal is a full-stack web-based logistics platform designed to optimize freight management using AI-driven tools. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js), it addresses inefficiencies in the logistics industry such as underutilized truck capacity, manual processes, and delayed deliveries.
 Repository Description
 Smart Freight Portal is a full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
+=======
+# Smart Freight Portal
+
+Smart Freight Portal is a full-stack logistics platform built with the MERN stack, designed to optimize freight management through AI-driven tools, real-time tracking, and automated processes.
+
+## Repository Description
+
+The Smart Freight Portal is a full-stack web-based logistics platform designed to optimize freight management using AI-driven tools. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js), it addresses inefficiencies in the logistics industry such as underutilized truck capacity, manual processes, and delayed deliveries.
+>>>>>>> 74155af
 Features
 
 Real-time Shipment Tracking: Provides live updates on shipment locations and statuses using Socket.IO.
@@ -66,8 +76,13 @@ API keys for Google Maps, JazzCash, Twilio, Cloudinary, and SMTP (e.g., Gmail)
 Steps
 
 Clone the Repository
+<<<<<<< HEAD
 git clone https://github.com/MyProVerse/smart-freight-portal.git
 cd smart-freight-portal
+=======
+git clone https://github.com/MyProVerse/Smart-Freight-Portal-MERN-App.git
+cd Smart-Freight-Portal-MERN-App
+>>>>>>> 74155af
 
 
 Set Up Environment Variables
@@ -189,4 +204,9 @@ LinkedIn: Ali Zaman - Full Stack Developer
 
 Check out my GitHub profile for more details!
 License
+<<<<<<< HEAD
 This project is licensed under the MIT License - see the LICENSE file for details.
+=======
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+>>>>>>> 74155af
